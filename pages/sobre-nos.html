@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre nos</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+    <header class="header-principal">
+
+        <!-- ESQUERDA -->
+        <div class="header-esquerda">
+    
+            <!-- HAMBURGUER -->
+            <div class="menu-hamburguer" id="menu-btn">
+                ☰
+            </div>
+    
+            <!-- LOGO -->
+            <div class="logo-header">
+                <img src="/assets/images/logobiovoltec.svg" alt="logo da biovoltec">
+            </div>
+    
+        </div>
+    
+        <!-- MENU DESKTOP -->
+        <section class="grid grid-template-columns-1">
+    
+            <a href="../index.html">
+                <div class="item-tela-principal">Início</div>
+            </a>
+    
+            <a href="/pages/sobre-nos.html">
+                <div class="item-tela-principal">Sobre nós</div>
+            </a>
+    
+            <a href="/pages/contatos.html">
+                <div class="item-tela-principal">Contatos</div>
+            </a>
+
+            <a href="/pages/cadastro-login/login.html">
+                <div class="item-tela-principal">Login</div>
+            </a>
+    
+        </section>
+    
+
+    
+    </header>
+ <div class="overlay" id="overlay"></div>  
+   <!-- MENU MOBILE -->
+   
+   <div class="menu-lateral" id="menu-mobile">
+   
+       <a href="../index.html">Início</a>
+       <a href="/pages/sobre-nos.html">Sobre nós</a>
+       <a href="/pages/contatos.html">Contatos</a>
+       <a href="/pages/cadastro-login/login.html">Login</a>
+   
+   </div>
+   <main>
+        <h1>Sobre Nós</h1>
+        <div class="bgSobrenos">
+            <p>
+                A Biovoltec é uma plataforma desenvolvida para conectar empresas fornecedoras de resíduos orgânicos a compradores interessados na produção de biogás e outras formas de energia sustentável. Nosso objetivo é facilitar a negociação entre as partes, promovendo o reaproveitamento de resíduos que muitas vezes seriam descartados de forma inadequada.
+Buscamos incentivar práticas sustentáveis no meio empresarial, contribuindo para a redução de impactos ambientais e para o fortalecimento da economia circular. Por meio da nossa plataforma, fornecedores podem anunciar resíduos disponíveis, enquanto compradores encontram oportunidades de aquisição de matéria-prima para geração de energia renovável.
+            </p>
+        </div>
+        <section id="sectionQuemSomos">
+            <h2>Quem somos</h2>
+            <div id="cardsQuemSomos">
+                <div class="cardNos">
+                    <img src="../assets/images/caioFonseca.jpeg" alt="">
+                    <p>Caio Fonseca</p>
+                    <span>Modelador de Dados</span>
+                    <a href="#"><img src="../assets/images/linkedin.svg" alt=""></a>
+                </div>
+                <div class="cardNos">
+                    <img src="../assets/images/gabriel.jpeg" alt="">
+                    <p>Gabriel Melitto</p>
+                    <span>Project Manager</span>
+                    <a href="#"><img src="../assets/images/linkedin.svg" alt=""></a>
+                </div>
+                <div class="cardNos">
+                    <img src="../assets/images/thiago.jpeg" alt="">
+                    <p>Thiago Franzini</p>
+                    <span>Designer UI/UX</span>
+                    <a href="#"><img src="../assets/images/linkedin.svg" alt=""></a>
+                </div>
+                <div class="cardNos">
+                    <img src="../assets/images/caioBononi.jpeg" alt="">
+                    <p>Caio Bononi</p>
+                    <span>Desenvolvedor Front-End</span>
+                    <a href="mailto:caiobononip@gmail.com"><img src="../assets/images/email.svg" alt=""></a>
+                </div>
+                <div class="cardNos">
+                    <img src="../assets/images/leandro.jpeg" alt="">
+                    <p>Leandro Ferreira</p>
+                    <span>Designer UI/UX</span>
+                    <a href="www.linkedin.com/in/leandro-ferreira-50b0a9245"><img src="../assets/images/linkedin.svg" alt=""></a>
+                </div>
+                <div class="cardNos">
+                    <img src="../assets/images/ryan.jpeg" alt="">
+                    <p>Ryan Gonçalves</p>
+                    <span>Modelador de Dados</span>
+                    <a href="https://www.linkedin.com/in/ryan-gon%C3%A7alves-b785ab3a4?utm_source=share_via&utm_content=profile&utm_medium=member_android"><img src="../assets/images/linkedin.svg" alt=""></a>
+                </div>
+            </div>
+        </section>
+   </main>
+    
+           <!-- Footer -->
+
+           <footer>
+
+            <div class="footer-container">
+        
+                <div class="logo-footer">
+                    <img src="/assets/images/logoFooter.svg" alt="Logo biovoltec Footer">
+                </div>
+        
+                <div class="footer-links">
+        
+                    <div class="footer-coluna">
+                        <h3>Navegação</h3>
+        
+                        <a href="../index.html">Início</a>
+                        <a href="sobre-nos.html">Sobre nós</a>
+                        <a href="contatos.html">Contato</a>
+                    </div>
+        
+                    <div class="footer-coluna">
+                        <h3>Conta do Usuário</h3>
+        
+                        <a href="configuracoes.html">Configurações</a>
+                        <a href="perfil.html">Perfil</a>
+                    </div>
+        
+                </div>
+        
+            </div>
+        
+            <div class="footer-bottom">
+                <span>©</span>
+                <p>2026. Biovoltec. Todos os direitos reservados</p>
+            </div>
+        
+        </footer>
+
+
+
+
+
+    <script>
+
+        const menuBtn = document.getElementById("menu-btn");
+        const menuMobile = document.getElementById("menu-mobile");
+        const overlay = document.getElementById("overlay");
+    
+        menuBtn.addEventListener("click", () => {
+    
+            menuMobile.classList.toggle("abrir");
+            overlay.classList.toggle("ativo");
+    
+        });
+    
+        overlay.addEventListener("click", () => {
+    
+            menuMobile.classList.remove("abrir");
+            overlay.classList.remove("ativo");
+    
+        });
+    
+    </script>
+</body>
+</html>

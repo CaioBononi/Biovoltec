@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tipo Escolhido</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+      <!-- header -->
+
+<!-- HEADER PRINCIPAL -->
+
+<header class="header-principal">
+
+    <!-- ESQUERDA -->
+    <div class="header-esquerda">
+
+        <!-- HAMBURGUER -->
+        <div class="menu-hamburguer" id="menu-btn">
+            ☰
+        </div>
+
+        <!-- LOGO -->
+        <div class="logo-header">
+            <img src="/assets/images/logobiovoltec.svg" alt="logo da biovoltec">
+        </div>
+
+    </div>
+
+    <!-- MENU DESKTOP -->
+    <section class="grid grid-template-columns-1">
+
+        <a href="index.html">
+            <div class="item-tela-principal">Início</div>
+        </a>
+
+        <a href="/pages/sobre-nos.html">
+            <div class="item-tela-principal">Sobre nós</div>
+        </a>
+
+        <a href="/pages/contatos.html">
+            <div class="item-tela-principal">Contatos</div>
+        </a>
+
+        <a href="/pages/empresa/perfil-empresa.html">
+            <div class="item-tela-principal">
+                <img style="width: 48px;" src="/assets/images/icone-perfil.svg" alt="">
+            </div>
+        </a>
+
+    </section>
+
+    <!-- PERFIL MOBILE -->
+    <div class="perfil-mobile">
+        <img src="/assets/images/icone-perfil.svg" alt="">
+    </div>
+
+</header>
+
+<!-- HEADER SECUNDARIO -->
+
+<header class="header-secundario">
+
+    <a href="/pages/empresa/interesses-declarados.html">
+        <div class="item-secundario">Interesses declarados</div>
+    </a>
+
+    <a href="/pages/empresa/buscar-residuo.html">
+        <div class="item-secundario">Buscar resíduos</div>
+    </a>
+
+    <a href="/pages/empresa/anunciar-interesse.html">
+        <div class="item-secundario">Anunciar interesses</div>
+    </a>
+
+    <a href="/pages/empresa/meus-interesses.html">
+        <div class="item-secundario">Meus interesses</div>
+    </a>
+
+    <a href="/pages/empresa/notificacoes-empresa.html">
+        <div class="item-secundario">Notificações</div>
+    </a>
+
+</header>
+
+<!-- MENU LATERAL MOBILE -->
+
+<div class="menu-lateral" id="menu-mobile">
+
+    <div class="top-menu">
+
+        <div class="logo-menu">
+            <img src="/assets/images/logobiovoltec.svg" alt="">
+        </div>
+
+        <div class="caixa-boas-vindas">
+            <h3>Olá, comprador!</h3>
+            <p>Encontre seus melhores parceiros aqui</p>
+        </div>
+
+    </div>
+
+    <div class="menu-links">
+
+        <h4>MENU</h4>
+
+        <a href="/pages/empresa/buscar-residuo.html">
+            🏠 Buscar residuo
+        </a>
+
+        <a href="/pages/empresa/interesses-declarados.html">
+            ♻ Interesses declarados
+        </a>
+
+        <a href="/pages/empresa/anunciar-interesse.html">
+            ➕ Anunciar interesses
+        </a>
+
+         <a href="/pages/empresa/meus-interesses.html">
+            👀 Meus interesses
+        </a>
+
+        <a href="/pages/empresa/notificacoes-empresa.html">
+            🔔 Notificações
+        </a>
+
+    </div>
+
+    <div class="menu-conta">
+
+        <h4>CONTA</h4>
+
+        <a href="/pages/empresa/perfil-empresa.html">
+            👤 Perfil
+        </a>
+
+        <a href="/pages/empresa/configuracoes-empresa.html">
+            ⚙ Configurações
+        </a>
+
+    </div>
+
+</div>
+
+<!-- OVERLAY -->
+
+<div class="overlay" id="overlay"></div>
+
+
+
+        <!-- Fim header -->
+
+         <section class="tipo-escolhido">
+
+    <!-- TOPO -->
+
+    <div class="tipo-escolhido-topo">
+
+      <p class="tipo-escolhido-texto">
+        Tipo selecionado:
+      </p>
+
+      <div class="tipo-escolhido-tag">
+
+        <div class="tipo-escolhido-tag-icone">
+          ✔
+        </div>
+
+        <span>Alimento</span>
+
+      </div>
+
+    </div>
+
+    <!-- TITULO -->
+
+    <h1 class="tipo-escolhido-titulo">
+      Anúncios que atendem ao tipo selecionado:
+    </h1>
+
+    <!-- CARDS -->
+
+    <div class="tipo-escolhido-cards">
+
+      <!-- CARD -->
+
+      <div class="tipo-escolhido-card">
+
+        <div class="tipo-escolhido-card-topo">
+
+          <div class="tipo-escolhido-card-foto"></div>
+
+          <div class="tipo-escolhido-card-info">
+
+            <h3>Resíduo:</h3>
+
+            <p>Quantidade:</p>
+
+          </div>
+
+        </div>
+
+        <div class="tipo-escolhido-card-empresa">
+          Empresa nome
+        </div>
+
+        <div class="tipo-escolhido-card-botoes">
+
+          <button class="tipo-escolhido-card-botao tipo-escolhido-card-botao-perfil">
+            Ver perfil
+          </button>
+
+         <button type="button"
+class="tipo-escolhido-card-botao tipo-escolhido-card-botao-detalhes"
+onclick="window.location.href='/pages/empresa/detalhes-oferta.html'">
+    Ver detalhes
+</button>
+
+          <button class="tipo-escolhido-card-botao tipo-escolhido-card-botao-interesse">
+            Declarar interesse
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+        <!-- Footer -->
+
+         <footer>
+
+    <div class="footer-container">
+
+        <div class="logo-footer">
+            <img src="/assets/images/logoFooter.svg" alt="Logo biovoltec Footer">
+        </div>
+
+        <div class="footer-links">
+
+            <div class="footer-coluna">
+                <h3>Navegação</h3>
+
+                <a href="index.html">Início</a>
+                <a href="sobre-nos.html">Sobre nós</a>
+                <a href="contatos.html">Contato</a>
+            </div>
+
+            <div class="footer-coluna">
+                <h3>Conta do Usuário</h3>
+
+                <a href="configuracoes.html">Configurações</a>
+                <a href="perfil.html">Perfil</a>
+            </div>
+
+            <div class="footer-coluna">
+                <h3>Opções do fornecedor</h3>
+
+                <a href="/pages/buscar-residuo.html">Buscar resíduos</a>
+                <a href="/pages/anunciar-interesse.html">Anunciar interesse</a>
+                <a href="perfil.html">Meus interesses</a>
+                <a href="perfil.html">Oferecer resíduos</a>
+                <a href="perfil.html">Notificações</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <span>©</span>
+        <p>2026. Biovoltec. Todos os direitos reservados</p>
+    </div>
+
+</footer>
+
+<script>
+
+    const menuBtn = document.getElementById("menu-btn");
+    const menuMobile = document.getElementById("menu-mobile");
+    const overlay = document.getElementById("overlay");
+
+    menuBtn.addEventListener("click", () => {
+
+        menuMobile.classList.toggle("abrir");
+        overlay.classList.toggle("ativo");
+
+    });
+
+    overlay.addEventListener("click", () => {
+
+        menuMobile.classList.remove("abrir");
+        overlay.classList.remove("ativo");
+
+    });
+
+</script>
+</body>
+</html>
